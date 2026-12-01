@@ -6,10 +6,6 @@ const commandersData: CommanderEntry[] = [
     "artCrop": "https://cards.scryfall.io/art_crop/front/6/8/68832214-2943-4253-8884-ffa490e84087.jpg?1783920545"
   },
   {
-    "name": "\"The Ignoble Serpent\"",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/a/1/a1510c0a-30d8-48b3-857f-6214f5e0efaf.jpg?1794862604"
-  },
-  {
     "name": "\"Zekes, Acid Rock Fan\"",
     "artCrop": "https://cards.scryfall.io/art_crop/front/7/e/7edeeae9-26d8-4e9f-8647-93a8f8cfd265.jpg?1794862623"
   },
@@ -419,7 +415,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Amalia Benavides Aguirre",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1796037811"
   },
   {
     "name": "Amanda Grayson, Logic's Link",
@@ -1263,7 +1259,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Baron Vladimir Harkonnen",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/0/90923093-b29e-44d6-8e86-7e7c12dd3c92.jpg?1795004073"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/0/90923093-b29e-44d6-8e86-7e7c12dd3c92.jpg?1796042123"
   },
   {
     "name": "Baron Von Count",
@@ -2199,7 +2195,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Chani, Blade of Sietch Tabr",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/6/e/6eb17c62-1ba0-4d5f-8947-ff04e09f0b84.jpg?1795004004"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/6/e/6eb17c62-1ba0-4d5f-8947-ff04e09f0b84.jpg?1796042145"
   },
   {
     "name": "Charix, the Raging Isle",
@@ -4175,7 +4171,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Geist of Saint Traft",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/5/4/541b9d55-f237-4ff2-9e47-c58a381f0633.jpg?1783924944"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/5/4/541b9d55-f237-4ff2-9e47-c58a381f0633.jpg?1796047325"
   },
   {
     "name": "General Chang, Cold Warrior",
@@ -8499,7 +8495,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Minsc & Boo, Timeless Heroes",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/2/928036c9-11b8-493e-b9f2-8fbd3487cd19.jpg?1790212691"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/2/928036c9-11b8-493e-b9f2-8fbd3487cd19.jpg?1796038415"
   },
   {
     "name": "Minsc, Beloved Ranger",
@@ -8639,7 +8635,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Mohiam, Imperial Truthsayer",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/589100fa-b201-417f-ade3-5ad531b2d1c5.jpg?1795020843"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/589100fa-b201-417f-ade3-5ad531b2d1c5.jpg?1796042154"
   },
   {
     "name": "Moira and Teshar",
@@ -8811,7 +8807,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Muad'Dib, Prophet Foretold",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/3/2/3259dcf4-ed05-4d7e-93ed-d9b17f8e2a8a.jpg?1795003725"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/3/2/3259dcf4-ed05-4d7e-93ed-d9b17f8e2a8a.jpg?1796042162"
   },
   {
     "name": "Muddle, the Ever-Changing",
@@ -9703,7 +9699,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Padishah Emperor Shaddam IV",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/5/2/5254fa46-3984-43ac-902b-e0771b3c6e36.jpg?1795004118"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/5/2/5254fa46-3984-43ac-902b-e0771b3c6e36.jpg?1796042118"
   },
   {
     "name": "Page, Loose Leaf",
@@ -9787,7 +9783,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Paul Atreides, Ducal Heir",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/3/0/30473f74-454b-4622-9c38-f71dea3b7139.jpg?1795129194"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/3/0/30473f74-454b-4622-9c38-f71dea3b7139.jpg?1796042075"
   },
   {
     "name": "Pavel Chekov, First Posting",
@@ -10027,7 +10023,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Princess Irulan Corrino",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/6/3/63d31118-94db-43c0-822e-ec7f84de2cea.jpg?1795003746"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/6/3/63d31118-94db-43c0-822e-ec7f84de2cea.jpg?1796042169"
   },
   {
     "name": "Princess Lucrezia",
@@ -10611,7 +10607,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Reverend Mother Jessica",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/d/9dd5c140-dbde-4d2a-b957-e832f759f073.jpg?1795004445"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/d/9dd5c140-dbde-4d2a-b957-e832f759f073.jpg?1796042102"
   },
   {
     "name": "Rex, Cyber-Hound",
@@ -13370,6 +13366,10 @@ const commandersData: CommanderEntry[] = [
     "artCrop": "https://cards.scryfall.io/art_crop/front/7/4/74785b3b-44df-4555-a036-082572b7f4e7.jpg?1783914627"
   },
   {
+    "name": "The Noble Serpent",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/a/1/a1510c0a-30d8-48b3-857f-6214f5e0efaf.jpg?1796077248"
+  },
+  {
     "name": "The Notary Hobbits",
     "artCrop": "https://cards.scryfall.io/art_crop/front/d/8/d876315f-b269-4254-a517-905c6e927462.jpg?1785412540"
   },
@@ -14407,7 +14407,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Uro, Titan of Nature's Wrath",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/a/0/a0b6a71e-56cb-4d25-8f2b-7a4f1b60900d.jpg?1783931516"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/a/0/a0b6a71e-56cb-4d25-8f2b-7a4f1b60900d.jpg?1796047338"
   },
   {
     "name": "Urtet, Remnant of Memnarch",
