@@ -1259,7 +1259,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Baron Vladimir Harkonnen",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/0/90923093-b29e-44d6-8e86-7e7c12dd3c92.jpg?1796042123"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/0/90923093-b29e-44d6-8e86-7e7c12dd3c92.jpg?1796205034"
   },
   {
     "name": "Baron Von Count",
@@ -2195,7 +2195,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Chani, Blade of Sietch Tabr",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/6/e/6eb17c62-1ba0-4d5f-8947-ff04e09f0b84.jpg?1796042145"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/6/e/6eb17c62-1ba0-4d5f-8947-ff04e09f0b84.jpg?1796205042"
   },
   {
     "name": "Charix, the Raging Isle",
@@ -8635,7 +8635,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Mohiam, Imperial Truthsayer",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/589100fa-b201-417f-ade3-5ad531b2d1c5.jpg?1796042154"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/589100fa-b201-417f-ade3-5ad531b2d1c5.jpg?1796205045"
   },
   {
     "name": "Moira and Teshar",
@@ -8807,7 +8807,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Muad'Dib, Prophet Foretold",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/3/2/3259dcf4-ed05-4d7e-93ed-d9b17f8e2a8a.jpg?1796042162"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/3/2/3259dcf4-ed05-4d7e-93ed-d9b17f8e2a8a.jpg?1796205048"
   },
   {
     "name": "Muddle, the Ever-Changing",
@@ -9699,7 +9699,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Padishah Emperor Shaddam IV",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/5/2/5254fa46-3984-43ac-902b-e0771b3c6e36.jpg?1796042118"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/5/2/5254fa46-3984-43ac-902b-e0771b3c6e36.jpg?1796205032"
   },
   {
     "name": "Page, Loose Leaf",
@@ -9783,7 +9783,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Paul Atreides, Ducal Heir",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/3/0/30473f74-454b-4622-9c38-f71dea3b7139.jpg?1796042075"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/3/0/30473f74-454b-4622-9c38-f71dea3b7139.jpg?1796205013"
   },
   {
     "name": "Pavel Chekov, First Posting",
@@ -10023,7 +10023,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Princess Irulan Corrino",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/6/3/63d31118-94db-43c0-822e-ec7f84de2cea.jpg?1796042169"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/6/3/63d31118-94db-43c0-822e-ec7f84de2cea.jpg?1796205051"
   },
   {
     "name": "Princess Lucrezia",
@@ -10607,7 +10607,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Reverend Mother Jessica",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/d/9dd5c140-dbde-4d2a-b957-e832f759f073.jpg?1796042102"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/d/9dd5c140-dbde-4d2a-b957-e832f759f073.jpg?1796205028"
   },
   {
     "name": "Rex, Cyber-Hound",
