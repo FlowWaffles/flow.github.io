@@ -7999,7 +7999,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Maeve, Insidious Singer",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/5/e/5e31ce2f-378e-4c00-abf3-6b9e0db98141.jpg?1787680772"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/5/e/5e31ce2f-378e-4c00-abf3-6b9e0db98141.jpg?1796387590"
   },
   {
     "name": "Maga, Traitor to Mortals",
