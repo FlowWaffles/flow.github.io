@@ -1439,7 +1439,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Beta Ray Bill",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/23a18d46-82d9-42b6-a057-6c1c7d2641a3.jpg?1794875984"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/23a18d46-82d9-42b6-a057-6c1c7d2641a3.jpg?1796615417"
   },
   {
     "name": "Betor, Ancestor's Voice",
@@ -1987,7 +1987,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Captain America, Team Leader",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/f/f/ff25a4f5-c1de-464b-8153-7678bca847a8.jpg?1791202003"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/f/f/ff25a4f5-c1de-464b-8153-7678bca847a8.jpg?1796614481"
   },
   {
     "name": "Captain America, Unbowed",
@@ -2871,7 +2871,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Doctor Doom, King of Latveria",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/1/91a7f124-79af-45c2-a43d-7004bbda3045.jpg?1791579831"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/1/91a7f124-79af-45c2-a43d-7004bbda3045.jpg?1796614460"
   },
   {
     "name": "Doctor Doom, Unrivaled",
@@ -2891,7 +2891,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Doctor Strange, Master of Magic",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/d/c/dce65d5f-6fd4-469f-97fd-636be341d793.jpg?1794875957"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/d/c/dce65d5f-6fd4-469f-97fd-636be341d793.jpg?1796615103"
   },
   {
     "name": "Doctor Strange, Surgeon",
@@ -5623,7 +5623,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Invisible Woman",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/8/d/8d239a23-9575-4202-804a-cab7c08a546d.jpg?1791201997"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/8/d/8d239a23-9575-4202-804a-cab7c08a546d.jpg?1796614330"
   },
   {
     "name": "Invisible Woman, Sue Storm",
@@ -5967,7 +5967,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Jean-Luc Picard, Luminary",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/1/3/136b07f3-b902-41af-8732-92c6448b6ef9.jpg?1792551639"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/1/3/136b07f3-b902-41af-8732-92c6448b6ef9.jpg?1796614007"
   },
   {
     "name": "Jean-Luc, Mon Capitaine",
@@ -12579,7 +12579,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "T'Challa, the Black Panther",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/d/7/d72c4452-b4f2-45a8-9127-42368a23ac6a.jpg?1791202017"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/d/7/d72c4452-b4f2-45a8-9127-42368a23ac6a.jpg?1796614520"
   },
   {
     "name": "T'Pol, Vulcan Representative",
