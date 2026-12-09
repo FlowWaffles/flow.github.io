@@ -1035,7 +1035,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Autumn Willow, Harmony",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/8/3/838ca991-a2b6-4bd2-8168-31bdb61b55ff.jpg?1792739932"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/8/3/838ca991-a2b6-4bd2-8168-31bdb61b55ff.jpg?1796744210"
   },
   {
     "name": "Avacyn, Angel of Hope",
@@ -1611,7 +1611,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Blor the Impervious",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/c/9c2239e5-cdbd-4d3d-81a1-5e18174f1209.jpg?1792739943"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/c/9c2239e5-cdbd-4d3d-81a1-5e18174f1209.jpg?1796744225"
   },
   {
     "name": "Blue Marvel, Adam Brashear",
@@ -1699,7 +1699,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Boss Uramon, Shadow's Reach",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/1/7/17b3e50c-c878-4131-a1ff-250d62699f4f.jpg?1792739821"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/1/7/17b3e50c-c878-4131-a1ff-250d62699f4f.jpg?1796744229"
   },
   {
     "name": "Bounteous Kirin",
@@ -2223,7 +2223,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Chief Magistrate of Mercadia",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/1/a/1aa3f1d6-92e5-4da2-a0e3-2c4df5619e1d.jpg?1792741607"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/1/a/1aa3f1d6-92e5-4da2-a0e3-2c4df5619e1d.jpg?1796744231"
   },
   {
     "name": "Chief Miles O'Brien",
@@ -2703,7 +2703,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Davvol, Evincar of Rath",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/c/9c8bf856-e7a6-4c58-b001-5ed27c7570ec.jpg?1792741612"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/c/9c8bf856-e7a6-4c58-b001-5ed27c7570ec.jpg?1796744246"
   },
   {
     "name": "Dawnsire, Sunstar Dreadnought",
@@ -3131,7 +3131,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Dyfed, the Guiding Hand",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/0/6/067f5bb8-eff0-4b6f-8b2a-77c902f6584e.jpg?1792739715"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/0/6/067f5bb8-eff0-4b6f-8b2a-77c902f6584e.jpg?1796744248"
   },
   {
     "name": "Dynaheir, Invoker Adept",
@@ -3215,7 +3215,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Ekthi, Contaminator Priest",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/6/967e3120-a12b-4051-a8fc-98e9cdd987f8.jpg?1792739663"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/6/967e3120-a12b-4051-a8fc-98e9cdd987f8.jpg?1796744251"
   },
   {
     "name": "Eladamri, Korvecdal",
@@ -4635,7 +4635,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Grakk the Pacifist",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/9/992a9202-c094-4624-9f7c-fc395dc918ea.jpg?1792739668"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/9/992a9202-c094-4624-9f7c-fc395dc918ea.jpg?1796744265"
   },
   {
     "name": "Grakmaw, Skyclave Ravager",
@@ -4663,7 +4663,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Grandmother Goby",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/d/4/d4133c12-436c-49d2-b1b2-30103d073168.jpg?1792739785"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/d/4/d4133c12-436c-49d2-b1b2-30103d073168.jpg?1796744268"
   },
   {
     "name": "Grandmother Sengir",
@@ -4843,7 +4843,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Gustha Ebbasdotter",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/f/9ff02aab-9532-445e-915c-3ccf71147c76.jpg?1795142345"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/f/9ff02aab-9532-445e-915c-3ccf71147c76.jpg?1796744270"
   },
   {
     "name": "Gut, Fanatical Priestess",
@@ -5763,7 +5763,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Istvan, Butcher of Eln",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/b/3/b30b1577-6b04-4ab5-92bc-ab54fdd5a621.jpg?1792739826"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/b/3/b30b1577-6b04-4ab5-92bc-ab54fdd5a621.jpg?1796744292"
   },
   {
     "name": "Isu the Abominable",
@@ -5907,7 +5907,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Jandor, Fortuned Traveler",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/0/5/05c31120-7d4a-42d9-adad-53970fdf566e.jpg?1792741662"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/0/5/05c31120-7d4a-42d9-adad-53970fdf566e.jpg?1796744294"
   },
   {
     "name": "Janice Rand, Essential Aide",
@@ -7891,7 +7891,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Lyna, Veil of Vengeance",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1796744297"
   },
   {
     "name": "Lynde, Cheerful Tormentor",
@@ -7927,7 +7927,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "M'Baku, Jabari Chieftain",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/2/e/2e330643-5714-4724-a65c-0873ce9cc5a6.jpg?1783903278"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/2/e/2e330643-5714-4724-a65c-0873ce9cc5a6.jpg?1796744751"
   },
   {
     "name": "M'Ress, Crew Coordinator",
@@ -8223,7 +8223,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Massimo, the Magician",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/b/e/bed6b0c6-6e25-4129-9d11-3e80157ddb42.jpg?1792741715"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/b/e/bed6b0c6-6e25-4129-9d11-3e80157ddb42.jpg?1796744312"
   },
   {
     "name": "Master Chef",
@@ -8943,7 +8943,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Nakia, Wakandan Operative",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/6/c/6cd88c80-a445-4f88-95e3-e370620c90fc.jpg?1783903276"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/6/c/6cd88c80-a445-4f88-95e3-e370620c90fc.jpg?1796744765"
   },
   {
     "name": "Nalia de'Arnise",
@@ -9079,7 +9079,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Nephilim Epochal",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/0/d/0d2ca6c6-f94f-4a2a-b9df-d67f9c8aae76.jpg?1792741740"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/0/d/0d2ca6c6-f94f-4a2a-b9df-d67f9c8aae76.jpg?1796744315"
   },
   {
     "name": "Neriv, Crackling Vanguard",
@@ -9459,7 +9459,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Okoye, Mighty and Adored",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/1/8/18ee486e-dc25-4de7-a71f-f11fdf100176.jpg?1783903267"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/1/8/18ee486e-dc25-4de7-a71f-f11fdf100176.jpg?1796744785"
   },
   {
     "name": "Ol' Buzzbark",
@@ -9467,7 +9467,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Olag and Miau, New Friends",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/d/7/d77ee4fa-1e10-4668-8666-86d37471a1b6.jpg?1792741750"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/d/7/d77ee4fa-1e10-4668-8666-86d37471a1b6.jpg?1796744317"
   },
   {
     "name": "Old Flitterfang",
@@ -10159,7 +10159,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Queen Mother Ramonda",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/6/b/6b971f0b-42de-46bc-8e26-51eb5be447ec.jpg?1783903294"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/6/b/6b971f0b-42de-46bc-8e26-51eb5be447ec.jpg?1796744797"
   },
   {
     "name": "Queen's Diamond",
@@ -10687,7 +10687,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Rikala, Homarid King",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/0/1/01f1ab6c-446d-4a38-b40d-39ea04f5977d.jpg?1792741756"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/0/1/01f1ab6c-446d-4a38-b40d-39ea04f5977d.jpg?1796744337"
   },
   {
     "name": "Rikku, Resourceful Guardian",
@@ -11203,7 +11203,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Sash and Waistcoat, Unmen",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/7/e/7ee28c45-01c4-4f15-83d5-ede29f05a256.jpg?1792739794"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/7/e/7ee28c45-01c4-4f15-83d5-ede29f05a256.jpg?1796744340"
   },
   {
     "name": "Saskia the Unyielding",
@@ -11719,7 +11719,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Sifa Grent",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/f/8/f8724ac3-45f2-4f4e-91c4-04c8d1c4eed5.jpg?1792741785"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/f/8/f8724ac3-45f2-4f4e-91c4-04c8d1c4eed5.jpg?1796744343"
   },
   {
     "name": "Sigarda, Champion of Light",
@@ -12575,7 +12575,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "T'Chaka, Venerable King",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/2/8/28deeaf6-c32b-41f1-b94f-0ae303377ea0.jpg?1783903263"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/2/8/28deeaf6-c32b-41f1-b94f-0ae303377ea0.jpg?1796744738"
   },
   {
     "name": "T'Challa, the Black Panther",
@@ -14115,7 +14115,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Tsagan, Raider Warlord",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/2/a/2ac9f9f1-fa80-4f56-8184-dadfe1a81d4c.jpg?1792741795"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/2/a/2ac9f9f1-fa80-4f56-8184-dadfe1a81d4c.jpg?1796744345"
   },
   {
     "name": "Tui and La, Moon and Ocean",
