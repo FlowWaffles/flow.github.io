@@ -6,10 +6,6 @@ const commandersData: CommanderEntry[] = [
     "artCrop": "https://cards.scryfall.io/art_crop/front/6/8/68832214-2943-4253-8884-ffa490e84087.jpg?1783920545"
   },
   {
-    "name": "\"Zekes, Acid Rock Fan\"",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/7/e/7edeeae9-26d8-4e9f-8647-93a8f8cfd265.jpg?1794862623"
-  },
-  {
     "name": "Aang and Katara",
     "artCrop": "https://cards.scryfall.io/art_crop/front/f/3/f333ea01-124f-4125-87ab-609be40e774c.jpg?1783904838"
   },
@@ -13367,7 +13363,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "The Noble Serpent",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/a/1/a1510c0a-30d8-48b3-857f-6214f5e0efaf.jpg?1796077248"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/a/1/a1510c0a-30d8-48b3-857f-6214f5e0efaf.jpg?1796855911"
   },
   {
     "name": "The Notary Hobbits",
@@ -15188,6 +15184,10 @@ const commandersData: CommanderEntry[] = [
   {
     "name": "Xavier Sal, Infested Captain",
     "artCrop": "https://cards.scryfall.io/art_crop/front/9/4/94a420c2-b1a8-4a98-a2a5-7f949d3081bc.jpg?1783913931"
+  },
+  {
+    "name": "Xeketh, Revenist Faithful",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/7/e/7edeeae9-26d8-4e9f-8647-93a8f8cfd265.jpg?1796855851"
   },
   {
     "name": "Xenagos, God of Revels",
