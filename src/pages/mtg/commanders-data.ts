@@ -7723,7 +7723,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Loran of the Third Path",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/e/5/e58c2b2c-4206-4e9c-97c4-4b58baa554de.jpg?1793111849"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/e/9e83a0ef-4fea-45ba-86c0-130d6687f7fe.jpg?1783913028"
   },
   {
     "name": "Loran, Disciple of History",
