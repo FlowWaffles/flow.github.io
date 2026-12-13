@@ -1035,7 +1035,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Avacyn, Angel of Hope",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/7/4/74e5dcec-ef1d-4461-bb23-61d98ff082dd.jpg?1783907976"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/3/1/317f1133-7cf8-4b7a-919e-88c45f8c2c3a.jpg?1783915727"
   },
   {
     "name": "Avacyn, Angel of Horror",
