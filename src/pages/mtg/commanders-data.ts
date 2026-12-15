@@ -4766,6 +4766,10 @@ const commandersData: CommanderEntry[] = [
     "artCrop": "https://cards.scryfall.io/art_crop/front/3/c/3c257fe6-1038-4167-ae78-90309974b925.jpg?1783908076"
   },
   {
+    "name": "Griselbrand",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/4/0/4069e510-f3f3-4668-9f13-3546fa9bc7c3.jpg?1797248856"
+  },
+  {
     "name": "Grishnákh, Brash Instigator",
     "artCrop": "https://cards.scryfall.io/art_crop/front/6/3/6385e769-f805-499d-9f47-494533362152.jpg?1783916282"
   },
@@ -5228,6 +5232,10 @@ const commandersData: CommanderEntry[] = [
   {
     "name": "Heroes in a Half Shell",
     "artCrop": "https://cards.scryfall.io/art_crop/front/c/c/ccc2a4e6-f505-4040-9d8a-c7b8e1a2b55e.jpg?1783904172"
+  },
+  {
+    "name": "Heroes of Bloomburrow",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797317392"
   },
   {
     "name": "Hex, Kellan's Companion",
@@ -10831,7 +10839,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Rootha, Ardent Artisan // Next Iteration",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/e/6/e6715141-7e4e-4bf4-bd13-0e496d1c2e28.jpg?1791813168"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/e/6/e6715141-7e4e-4bf4-bd13-0e496d1c2e28.jpg?1797262306"
   },
   {
     "name": "Rootha, Mastering the Moment",
@@ -15571,7 +15579,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Zimone the Calculating // Simple Subtraction",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/4/5/45695988-6b78-468a-b12b-bcb92c405761.jpg?1791813199"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/4/5/45695988-6b78-468a-b12b-bcb92c405761.jpg?1797262314"
   },
   {
     "name": "Zimone, All-Questioning",
