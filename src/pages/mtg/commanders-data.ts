@@ -2867,7 +2867,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Doctor Doom, King of Latveria",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/1/91a7f124-79af-45c2-a43d-7004bbda3045.jpg?1796614460"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/9/1/91a7f124-79af-45c2-a43d-7004bbda3045.jpg?1797456290"
   },
   {
     "name": "Doctor Doom, Unrivaled",
