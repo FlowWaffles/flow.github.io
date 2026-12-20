@@ -5234,10 +5234,6 @@ const commandersData: CommanderEntry[] = [
     "artCrop": "https://cards.scryfall.io/art_crop/front/c/c/ccc2a4e6-f505-4040-9d8a-c7b8e1a2b55e.jpg?1783904172"
   },
   {
-    "name": "Heroes of Bloomburrow",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797317392"
-  },
-  {
     "name": "Hex, Kellan's Companion",
     "artCrop": "https://cards.scryfall.io/art_crop/front/2/e/2efa20f2-2ff9-4066-9f3c-ff77afc30494.jpg?1793867406"
   },
@@ -5600,6 +5596,10 @@ const commandersData: CommanderEntry[] = [
   {
     "name": "Inquisitor Eisenhorn",
     "artCrop": "https://cards.scryfall.io/art_crop/front/b/d/bdf1ccf7-e95f-4d08-be51-83fba78c4c2d.jpg?1783920845"
+  },
+  {
+    "name": "Inquisitor Greyfax",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/8/6/86a4afac-69fd-46e9-8009-58de59bf3f5c.jpg?1783920952"
   },
   {
     "name": "Inspiring Leader",
@@ -8410,6 +8410,10 @@ const commandersData: CommanderEntry[] = [
     "artCrop": "https://cards.scryfall.io/art_crop/front/9/5/955848c0-5092-4e13-97c9-5978d44d5586.jpg?1783904087"
   },
   {
+    "name": "Michelangelo, Mutant BFF",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/0/2/02f7281f-b50c-4a1c-a2fc-3caeb6ab7d41.jpg?1783904087"
+  },
+  {
     "name": "Michelangelo, On the Scene",
     "artCrop": "https://cards.scryfall.io/art_crop/front/6/0/60a80d88-1f76-4a97-9e61-3a0d6304c9c2.jpg?1783904134"
   },
@@ -11198,6 +11202,10 @@ const commandersData: CommanderEntry[] = [
     "artCrop": "https://cards.scryfall.io/art_crop/front/d/2/d224c50f-8146-4c91-9401-04e5bd306d02.jpg?1783944135"
   },
   {
+    "name": "Sash and Waistcoat, Unmen",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/7/e/7ee28c45-01c4-4f15-83d5-ede29f05a256.jpg?1796744340"
+  },
+  {
     "name": "Saskia the Unyielding",
     "artCrop": "https://cards.scryfall.io/art_crop/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083"
   },
@@ -12604,6 +12612,10 @@ const commandersData: CommanderEntry[] = [
   {
     "name": "Taigam, Master Opportunist",
     "artCrop": "https://cards.scryfall.io/art_crop/front/8/6/8693d631-05f6-414d-9e49-6385746e8960.jpg?1783907388"
+  },
+  {
+    "name": "Taigam, Ojutai Master",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/b/4/b47e2781-544f-442c-98d0-43b9d91bab03.jpg?1783935935"
   },
   {
     "name": "Taigam, Sidisi's Hand",
@@ -15384,6 +15396,10 @@ const commandersData: CommanderEntry[] = [
   {
     "name": "Yurlok of Scorch Thrash",
     "artCrop": "https://cards.scryfall.io/art_crop/front/e/a/ead8a1f5-6260-47fa-a649-43711ec5bbeb.jpg?1783928767"
+  },
+  {
+    "name": "Yusri, Fortune's Flame",
+    "artCrop": "https://cards.scryfall.io/art_crop/front/b/f/bfab9e33-0d07-46e6-be06-1eaffe26cbfd.jpg?1783926808"
   },
   {
     "name": "Zabaz, the Glimmerwasp",
