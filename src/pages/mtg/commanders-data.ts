@@ -15603,7 +15603,7 @@ const commandersData: CommanderEntry[] = [
   },
   {
     "name": "Zirda, the Dawnwaker",
-    "artCrop": "https://cards.scryfall.io/art_crop/front/1/b/1bd8e61c-2ee8-4243-a848-7008810db8a0.jpg?1783931007"
+    "artCrop": "https://cards.scryfall.io/art_crop/front/1/b/1bd8e61c-2ee8-4243-a848-7008810db8a0.jpg?1798356425"
   },
   {
     "name": "Zirilan of the Claw",
